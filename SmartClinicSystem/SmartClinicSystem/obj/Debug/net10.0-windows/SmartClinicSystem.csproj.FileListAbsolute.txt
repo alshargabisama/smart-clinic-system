@@ -1,0 +1,17 @@
+D:\SmartClinicSystem\SmartClinicSystem\bin\Debug\net10.0-windows\SmartClinicSystem.exe
+D:\SmartClinicSystem\SmartClinicSystem\bin\Debug\net10.0-windows\SmartClinicSystem.deps.json
+D:\SmartClinicSystem\SmartClinicSystem\bin\Debug\net10.0-windows\SmartClinicSystem.runtimeconfig.json
+D:\SmartClinicSystem\SmartClinicSystem\bin\Debug\net10.0-windows\SmartClinicSystem.dll
+D:\SmartClinicSystem\SmartClinicSystem\bin\Debug\net10.0-windows\SmartClinicSystem.pdb
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.Form1.resources
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.csproj.GenerateResource.cache
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.AssemblyInfoInputs.cache
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.AssemblyInfo.cs
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.csproj.CoreCompileInputs.cache
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.dll
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\refint\SmartClinicSystem.dll
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.pdb
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartClinicSystem.genruntimeconfig.cache
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\ref\SmartClinicSystem.dll
+D:\SmartClinicSystem\SmartClinicSystem\obj\Debug\net10.0-windows\SmartCli.7A61CBC1.Up2Date
